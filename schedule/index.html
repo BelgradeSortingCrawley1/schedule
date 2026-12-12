@@ -42,11 +42,30 @@
   .opt p{margin-top:12px}
   .opt .btn{margin-top:18px}
   .call{font-size:15px;color:#4A5B70}.call a{color:#2A384C;text-decoration:none;border-bottom:1px solid rgba(42,56,76,.3)}
+  /* palette: Burlap page, Ivory panel, Charcoal text, Chalet Oak accents */
+  html,body{background:#C9BBA9;color:#2B2B2B}
+  main{background:#C9BBA9}
+  .frame{border-color:rgba(161,124,91,.55)}
+  .panel{width:100%;max-width:780px;background:#F3F0E8;padding:56px 64px 64px;display:flex;flex-direction:column;align-items:center;box-shadow:0 1px 3px rgba(43,43,43,.08);position:relative;z-index:2}
+  .back{color:#5A5446}.back:hover{color:#2B2B2B}
+  h1,.sub,h2,section p,.call,.paper,.secure,dd,dd a,dt{color:#2B2B2B}
+  .sub{color:#5A5446}
+  .secure,dt{color:#5A5446}
+  section+section{border-top-color:rgba(161,124,91,.4)}
+  .paper{display:inline;border-bottom:0;text-decoration:underline;text-decoration-color:rgba(43,43,43,.35);text-underline-offset:3px}.paper-wrap{margin-top:18px}.paper:hover{color:#2B2B2B;border-color:#2B2B2B}
+  .call a{color:#2B2B2B;border-bottom-color:rgba(43,43,43,.35)}
+  .alert{border-left-color:#A17C5B;background:rgba(201,187,169,.22);color:#2B2B2B}
+  .btn{background-color:#2B2B2B;color:#F3F0E8;box-shadow:none}
+  .btn:hover{background-color:#5A5446}
+  .col{margin-top:52px}
+  a:focus-visible{outline-color:#2B2B2B}
+  @media (max-width:640px){main{padding:40px 22px 56px}.panel{padding:40px 24px 44px}}
 </style>
 </head>
 <body>
 <div class="frame" aria-hidden="true"></div>
 <main>
+<div class="panel">
   <a class="back" href="/">Back</a>
   <h1>Schedule</h1>
   <p class="sub">A conversation with Dr. Monson</p>
@@ -69,6 +88,7 @@
       <p class="call">Prefer to call? <a href="tel:"></a></p>
     </section>
   </div>
+</div>
 </main>
 </body>
 </html>

@@ -42,11 +42,30 @@
   dl{margin-top:20px;display:grid;grid-template-columns:auto 1fr;gap:8px 22px;font-size:15px}
   dt{font-family:"Montserrat","DM Sans",Arial,sans-serif;font-weight:600;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#6B7C90;padding-top:3px}
   dd a,dd{color:#2A384C;text-decoration:none}dd a:hover{text-decoration:underline}
+  /* palette: Burlap page, Ivory panel, Charcoal text, Chalet Oak accents */
+  html,body{background:#C9BBA9;color:#2B2B2B}
+  main{background:#C9BBA9}
+  .frame{border-color:rgba(161,124,91,.55)}
+  .panel{width:100%;max-width:780px;background:#F3F0E8;padding:56px 64px 64px;display:flex;flex-direction:column;align-items:center;box-shadow:0 1px 3px rgba(43,43,43,.08);position:relative;z-index:2}
+  .back{color:#5A5446}.back:hover{color:#2B2B2B}
+  h1,.sub,h2,section p,.call,.paper,.secure,dd,dd a,dt{color:#2B2B2B}
+  .sub{color:#5A5446}
+  .secure,dt{color:#5A5446}
+  section+section{border-top-color:rgba(161,124,91,.4)}
+  .paper{display:inline;border-bottom:0;text-decoration:underline;text-decoration-color:rgba(43,43,43,.35);text-underline-offset:3px}section .paper-wrap{margin-top:18px;font-size:13px}.paper:hover{color:#2B2B2B;border-color:#2B2B2B}
+  .call a{color:#2B2B2B;border-bottom-color:rgba(43,43,43,.35)}
+  .alert{border-left-color:#A17C5B;background:rgba(201,187,169,.22);color:#2B2B2B}
+  .btn{background-color:#2B2B2B;color:#F3F0E8;box-shadow:none}
+  .btn:hover{background-color:#5A5446}
+  .col{margin-top:52px}
+  a:focus-visible{outline-color:#2B2B2B}
+  @media (max-width:640px){main{padding:40px 22px 56px}.panel{padding:40px 24px 44px}}
 </style>
 </head>
 <body>
 <div class="frame" aria-hidden="true"></div>
 <main>
+<div class="panel">
   <a class="back" href="/">Back</a>
   <h1>Records Request</h1>
   <p class="sub">Monson Vision</p>
@@ -56,7 +75,7 @@
       <p>Request a copy of your medical or financial records, or have them sent directly to another provider. Complete the online form; requests are processed within 30 calendar days.</p>
       <a class="btn" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=VcmsRZ5yuE2KsJAtCBu1yfQqU93Hb2RHlSgYtVdmuD9UODlTVzlCTFlZU1FESDRONlVIMUJERlVBNi4u">Begin Patient Request</a>
       <p class="secure"><svg width="11" height="13" viewBox="0 0 11 13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1"><rect x=".5" y="5.5" width="10" height="7" rx="1"/><path d="M2.5 5.5V3.5a3 3 0 0 1 6 0v2"/></svg><span>Secure, encrypted submission<span class="dot"> &middot; </span><span class="l2">Kept confidential under HIPAA</span></span></p>
-      <a class="paper" href="/records/records-authorization.pdf" download>Prefer paper? Download the PDF authorization form</a>
+      <p class="paper-wrap"><a class="paper" href="/records/records-authorization.pdf" download>Prefer paper? Download the PDF authorization form</a></p>
     </section>
     <section>
       <h2>Medical Practices</h2>
@@ -67,6 +86,7 @@
       </dl>
     </section>
   </div>
+</div>
 </main>
 </body>
 </html>
