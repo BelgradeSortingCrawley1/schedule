@@ -101,12 +101,21 @@
   .urgent{margin:28px auto 0;max-width:none;text-align:center;font-size:13.5px;line-height:1.6;color:#484A3F}
   .newwin{margin-top:20px;font-size:12.5px;text-align:center}.newwin a{color:#484A3F;text-decoration:underline;text-decoration-color:rgba(72,74,63,.35);text-underline-offset:3px}
   @media (max-width:640px){.card{padding:24px;margin-top:36px}.welcome{font-size:18px}.lede{font-size:15px}.bookings{height:1850px}}
+  /* v6: white card, Shire Back + subtitle, floating Back */
+  .card{background:#FFFFFF}
+  main>.back,main>.sub{color:#484A3F}main>.back:hover{color:#2F2F31}
+  .floatback{position:fixed;top:40px;left:44px;z-index:5;font-family:"DM Sans",Arial,sans-serif;font-size:12px;letter-spacing:4px;text-transform:uppercase;color:#484A3F;text-decoration:none;background:rgba(247,245,239,.92);padding:8px 12px;opacity:0;pointer-events:none;transition:opacity .25s ease}
+  .floatback.show{opacity:1;pointer-events:auto}.floatback:hover{color:#2F2F31}
+  @media (max-width:640px){.floatback{top:20px;left:20px;font-size:11px;letter-spacing:3px;padding:7px 10px}}
 </style>
 </head>
 <body>
 <div class="frame" aria-hidden="true"></div>
+<a class="floatback" href="/" aria-label="Back to home">&larr; Back</a>
 <main>
+  <a class="back back-top" href="/">Back</a>
   <h1>Schedule</h1>
+  <p class="sub">A conversation with Dr. Monson</p>
   <div class="card">
     <h2 class="welcome">For Established Monson Vision Patients</h2>
     <p class="lede">Whether you&rsquo;d like to check in, review your progress, or just let us know how you&rsquo;re doing, Dr. Monson sets aside complimentary 15-minute phone and video conversations to stay connected with you one-on-one. Select a format below to choose a time.</p>
@@ -115,7 +124,10 @@
     <p class="urgent">This scheduling tool is not monitored for urgent concerns. For a medical emergency, call 911 or go to the nearest emergency room.</p>
   </div>
   <p class="newwin"><a href="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" target="_blank" rel="noopener">Having trouble? Open the scheduler in a new window</a></p>
-  <a class="back back-end" href="/">Back to Home</a>
 </main>
+<script>
+(function(){var t=document.querySelector('.back-top'),f=document.querySelector('.floatback');if(!t||!f||!('IntersectionObserver' in window)){if(f)f.classList.add('show');return;}
+new IntersectionObserver(function(e){f.classList.toggle('show',!e[0].isIntersecting);}).observe(t);})();
+</script>
 </body>
 </html>
