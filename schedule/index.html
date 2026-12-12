@@ -90,23 +90,31 @@
   .urgent{margin:24px auto 0;max-width:none;text-align:center;font-size:13px;line-height:1.6;color:#7A7A7A}
   @media (max-width:640px){.card{padding:32px 18px 26px}.welcome{font-size:17px}.lede{font-size:15px}}
   main>.back-end{margin:40px 0 0;font-size:11px;letter-spacing:3.5px}
+  /* Schedule v5 (Bryan's spec): Linen II page, Linen III card, no dark stage */
+  html,body,main{background:#F7F5EF}
+  main>h1{color:#2F2F31}
+  main>.back,main>.back-end{color:#484A3F}main>.back:hover,main>.back-end:hover{color:#2F2F31}
+  .card{position:relative;z-index:2;width:100%;max-width:640px;margin-top:48px;background:#FAFAF6;border:1px solid #D3CEC3;border-top:2px solid #A68A5B;box-shadow:0 12px 32px rgba(47,47,49,.04);padding:48px}
+  .welcome{font-family:"Montserrat","DM Sans",Arial,sans-serif;font-weight:700;font-size:19px;line-height:1.35;color:#5F6953;margin:0}
+  .lede{margin-top:14px;font-size:16px;line-height:1.6;color:#484A3F}
+  .divider{border:0;border-top:1px solid rgba(201,192,179,.5);margin:36px 0 28px}
+  .urgent{margin:28px auto 0;max-width:none;text-align:center;font-size:13.5px;line-height:1.6;color:#484A3F}
+  .newwin{margin-top:20px;font-size:12.5px;text-align:center}.newwin a{color:#484A3F;text-decoration:underline;text-decoration-color:rgba(72,74,63,.35);text-underline-offset:3px}
+  @media (max-width:640px){.card{padding:24px;margin-top:36px}.welcome{font-size:18px}.lede{font-size:15px}.bookings{height:1850px}}
 </style>
 </head>
 <body>
 <div class="frame" aria-hidden="true"></div>
 <main>
   <h1>Schedule</h1>
-  <div class="stage">
-    <p class="who">Bryan K Monson MD</p>
-    <div class="card">
-      <h2 class="welcome">For Established Monson Vision Patients</h2>
-      <p class="lede">Whether you&rsquo;d like to check in, review your progress, or just let us know how you&rsquo;re doing, Dr. Monson sets aside complimentary 15-minute phone and video conversations to stay connected with you one-on-one. Select a format below to choose a time.</p>
-      <hr class="divider">
-      <div class="bookwrap"><iframe class="bookings" src="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" title="Book a conversation with Dr. Monson" loading="lazy"></iframe></div>
-      <p class="urgent">This scheduling tool is not monitored for urgent concerns. For a medical emergency, call 911 or go to the nearest emergency room.</p>
-    </div>
-    <p class="newwin"><a href="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" target="_blank" rel="noopener">Having trouble? Open the scheduler in a new window</a></p>
+  <div class="card">
+    <h2 class="welcome">For Established Monson Vision Patients</h2>
+    <p class="lede">Whether you&rsquo;d like to check in, review your progress, or just let us know how you&rsquo;re doing, Dr. Monson sets aside complimentary 15-minute phone and video conversations to stay connected with you one-on-one. Select a format below to choose a time.</p>
+    <hr class="divider">
+    <div class="bookwrap"><iframe class="bookings" src="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" title="Book a conversation with Dr. Monson" loading="lazy"></iframe></div>
+    <p class="urgent">This scheduling tool is not monitored for urgent concerns. For a medical emergency, call 911 or go to the nearest emergency room.</p>
   </div>
+  <p class="newwin"><a href="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" target="_blank" rel="noopener">Having trouble? Open the scheduler in a new window</a></p>
   <a class="back back-end" href="/">Back to Home</a>
 </main>
 </body>
