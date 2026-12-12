@@ -32,9 +32,12 @@
   .foot{margin-top:56px;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#52677F;line-height:1.8}
   .foot a{color:#52677F;text-decoration:none}.foot a:hover{color:#2A384C}
   @media (max-width:640px){h1{font-size:28px;letter-spacing:7px;text-indent:7px}.sub{font-size:12px;letter-spacing:4px;text-indent:4px}.btn{width:min(280px,80vw)}main{background-attachment:scroll}}
+  .frame{position:fixed;inset:22px;border:1px solid rgba(42,56,76,.28);pointer-events:none;z-index:1}
+  @media (max-width:640px){.frame{inset:12px}}
 </style>
 </head>
 <body>
+<div class="frame" aria-hidden="true"></div>
 <main>
   <a class="back" href="/">Back</a>
   <h1>Medical Records</h1>
