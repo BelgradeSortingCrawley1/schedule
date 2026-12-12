@@ -68,6 +68,19 @@
   .newwin{font-size:12.5px !important;margin-top:14px !important;text-align:center}.newwin a{color:#0D2339;text-decoration:underline;text-decoration-color:rgba(13,35,57,.35);text-underline-offset:3px}
   @media (max-width:640px){.bookings{height:1800px}}
   @media (max-width:640px){main{padding:64px 18px 56px}.panel{margin-top:40px;padding:40px 22px 44px}}
+  /* Schedule v3: Linen page, Ink Blue stage, white scheduler */
+  html,body,main{background:#F7F5EF}
+  .frame{border-color:rgba(166,138,91,.55)}
+  main>h1{color:#0D2339}main>.sub{color:rgba(13,35,57,.72)}main>.back{color:rgba(13,35,57,.72)}main>.back:hover{color:#0D2339}
+  .intro{margin-top:30px;max-width:560px;text-align:center;font-size:16px;line-height:1.6;color:#0D2339}
+  .stage{position:relative;z-index:2;width:100%;max-width:1040px;margin-top:44px;background:#0D2339;padding:56px 24px 40px;display:flex;flex-direction:column;align-items:center}
+  .stage::before{content:"";position:absolute;inset:14px;border:1px solid rgba(166,138,91,.55);pointer-events:none}
+  .who{font-family:"DM Sans",Arial,sans-serif;font-weight:400;font-size:13px;letter-spacing:.32em;text-indent:.32em;text-transform:uppercase;color:#F7F5EF;margin-bottom:22px}
+  .bookwrap{width:100%;max-width:420px;margin:0 auto;overflow:hidden;background:#FFFFFF}
+  .bookings{display:block;width:calc(100% + 20px);margin-left:-10px;height:1750px;margin-top:-96px;border:0;background:#FFFFFF}
+  .newwin{margin-top:18px;font-size:12.5px;text-align:center}.newwin a{color:rgba(247,245,239,.85);text-decoration:underline;text-decoration-color:rgba(247,245,239,.35);text-underline-offset:3px}
+  .urgent{margin-top:28px;max-width:620px;text-align:center;font-size:13px;line-height:1.6;color:rgba(13,35,57,.8)}
+  @media (max-width:640px){.stage{padding:44px 12px 32px}.stage::before{inset:8px}.bookings{height:1850px}.intro{font-size:15px}}
 </style>
 </head>
 <body>
@@ -76,18 +89,13 @@
   <a class="back" href="/">Back</a>
   <h1>Schedule</h1>
   <p class="sub">A conversation with Dr. Monson</p>
-  <div class="panel">
-  <div class="col">
-    <section>
-      <p class="alert">This scheduling tool is not monitored for urgent concerns. For a medical emergency, call 911 or go to the nearest emergency room.</p>
-      <p>A complimentary 15-minute conversation for established patients, by phone or secure video. Choose a format below to see available times.</p>
-    </section>
-    <section class="book">
-      <div class="bookwrap"><iframe class="bookings" src="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" title="Book a conversation with Dr. Monson" loading="lazy"></iframe></div>
-      <p class="newwin"><a href="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" target="_blank" rel="noopener">Having trouble? Open the scheduler in a new window</a></p>
-    </section>
+  <p class="intro">A complimentary 15-minute conversation for established patients, by phone or secure video.</p>
+  <div class="stage">
+    <p class="who">Bryan K Monson MD</p>
+    <div class="bookwrap"><iframe class="bookings" src="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" title="Book a conversation with Dr. Monson" loading="lazy"></iframe></div>
+    <p class="newwin"><a href="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" target="_blank" rel="noopener">Having trouble? Open the scheduler in a new window</a></p>
   </div>
-</div>
+  <p class="urgent">This scheduling tool is not monitored for urgent concerns. For a medical emergency, call 911 or go to the nearest emergency room.</p>
 </main>
 </body>
 </html>
