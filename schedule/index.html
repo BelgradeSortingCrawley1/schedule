@@ -63,7 +63,8 @@
   main>h1{color:#F7F5EF}main>.sub{color:rgba(247,245,239,.82)}main>.back{color:rgba(247,245,239,.8)}main>.back:hover{color:#FAFAF6}
   .col{max-width:760px}
   section.book{margin-top:32px;padding-top:32px}
-  .bookings{display:block;width:100%;max-width:440px;margin:0 auto;height:1750px;border:0;background:#FFFFFF}
+  .bookwrap{max-width:440px;margin:0 auto;overflow:hidden}
+  .bookings{display:block;width:100%;height:1750px;margin-top:-96px;border:0;background:#FFFFFF}
   .newwin{font-size:12.5px !important;margin-top:14px !important;text-align:center}.newwin a{color:#0D2339;text-decoration:underline;text-decoration-color:rgba(13,35,57,.35);text-underline-offset:3px}
   @media (max-width:640px){.bookings{height:1800px}}
   @media (max-width:640px){main{padding:64px 18px 56px}.panel{margin-top:40px;padding:40px 22px 44px}}
@@ -82,7 +83,7 @@
       <p>A complimentary 15-minute conversation for established patients, by phone or secure video. Choose a format below to see available times.</p>
     </section>
     <section class="book">
-      <iframe class="bookings" src="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" title="Book a conversation with Dr. Monson" loading="lazy"></iframe>
+      <div class="bookwrap"><iframe class="bookings" src="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" title="Book a conversation with Dr. Monson" loading="lazy"></iframe></div>
       <p class="newwin"><a href="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" target="_blank" rel="noopener">Having trouble? Open the scheduler in a new window</a></p>
     </section>
   </div>
