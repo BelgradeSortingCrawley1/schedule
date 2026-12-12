@@ -81,6 +81,14 @@
   .newwin{margin-top:18px;font-size:12.5px;text-align:center}.newwin a{color:rgba(247,245,239,.85);text-decoration:underline;text-decoration-color:rgba(247,245,239,.35);text-underline-offset:3px}
   .urgent{margin-top:28px;max-width:620px;text-align:center;font-size:13px;line-height:1.6;color:rgba(13,35,57,.8)}
   @media (max-width:640px){.stage{padding:44px 12px 32px}.stage::before{inset:8px}.bookings{height:1850px}.intro{font-size:15px}}
+  /* Schedule v4: white card inside the Ink Blue stage */
+  .stage{margin-top:48px}
+  .card{width:100%;max-width:600px;background:#FFFFFF;padding:48px 44px 36px}
+  .welcome{font-family:"Montserrat","DM Sans",Arial,sans-serif;font-weight:600;font-size:18px;line-height:1.35;letter-spacing:.01em;text-transform:none;color:#2F2F31;margin:0}
+  .lede{margin-top:14px;font-size:16px;line-height:1.7;color:#0D2339}
+  .divider{border:0;border-top:1px solid rgba(166,138,91,.45);margin:36px 0 28px}
+  .urgent{margin:24px auto 0;max-width:none;text-align:center;font-size:13px;line-height:1.6;color:#7A7A7A}
+  @media (max-width:640px){.card{padding:32px 18px 26px}.welcome{font-size:17px}.lede{font-size:15px}}
 </style>
 </head>
 <body>
@@ -89,13 +97,17 @@
   <a class="back" href="/">Back</a>
   <h1>Schedule</h1>
   <p class="sub">A conversation with Dr. Monson</p>
-  <p class="intro">A complimentary 15-minute conversation for established patients, by phone or secure video.</p>
   <div class="stage">
     <p class="who">Bryan K Monson MD</p>
-    <div class="bookwrap"><iframe class="bookings" src="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" title="Book a conversation with Dr. Monson" loading="lazy"></iframe></div>
+    <div class="card">
+      <h2 class="welcome">For Established Monson Vision Patients</h2>
+      <p class="lede">Whether you&rsquo;d like to check in, review your progress, or just let us know how you&rsquo;re doing, Dr. Monson sets aside complimentary 15-minute phone and video conversations to stay connected with you one-on-one. Select a format below to choose a time.</p>
+      <hr class="divider">
+      <div class="bookwrap"><iframe class="bookings" src="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" title="Book a conversation with Dr. Monson" loading="lazy"></iframe></div>
+      <p class="urgent">This scheduling tool is not monitored for urgent concerns. For a medical emergency, call 911 or go to the nearest emergency room.</p>
+    </div>
     <p class="newwin"><a href="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" target="_blank" rel="noopener">Having trouble? Open the scheduler in a new window</a></p>
   </div>
-  <p class="urgent">This scheduling tool is not monitored for urgent concerns. For a medical emergency, call 911 or go to the nearest emergency room.</p>
 </main>
 </body>
 </html>
