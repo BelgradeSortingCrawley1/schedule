@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300&family=DM+Sans:wght@400&family=Montserrat:wght@600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300&family=DM+Sans:wght@400&family=EB+Garamond:ital,wght@0,400;1,400&family=Montserrat:wght@600&display=swap" rel="stylesheet">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -34,14 +34,14 @@
   a:focus-visible{outline:2px solid #0D2339;outline-offset:4px}
   @media (max-width:640px){h1{font-size:28px;letter-spacing:7px;text-indent:7px}.sub{font-size:12px;letter-spacing:4px;text-indent:4px}
     main{background-attachment:scroll;padding:64px 26px 80px}.frame{inset:12px}.col{margin-top:48px}section p{font-size:15px}.btn{font-size:9.5px}}
-  .secure{margin-top:14px;display:flex;align-items:center;gap:7px;font-size:12px;color:#0D2339}
-  .secure svg{flex:none;align-self:flex-start;margin-top:2px}
-  @media (max-width:640px){.secure .dot{display:none}.secure .l2{display:block}}
-  .paper{display:inline-block;margin-top:18px;font-size:13px;color:#0D2339;text-decoration:none;border-bottom:1px solid rgba(82,103,127,.35)}
-  .paper:hover{color:#0D2339;border-color:#0D2339}
-  dl{margin-top:20px;display:grid;grid-template-columns:auto 1fr;gap:8px 22px;font-size:15px}
-  dt{font-family:"Montserrat","DM Sans",Arial,sans-serif;font-weight:600;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#0D2339;padding-top:3px}
-  dd a,dd{color:#0D2339;text-decoration:none}dd a:hover{text-decoration:underline}
+  .alert{margin-top:0;padding:14px 18px;border-left:2px solid #9A7B4A;background:rgba(255,255,255,.35);font-size:14px;line-height:1.55;color:#0D2339;max-width:none}
+  .col{margin-top:0}
+  .alert+p{margin-top:20px}
+  section.opt{margin-top:30px;padding-top:30px}
+  section.last{margin-top:30px;padding-top:0;border-top:0}
+  .opt p{margin-top:12px}
+  .opt .btn{margin-top:18px}
+  .call{font-size:15px;color:#0D2339}.call a{color:#0D2339;text-decoration:none;border-bottom:1px solid rgba(42,56,76,.3)}
   /* palette: Stone II page, Linen III plate, Ink Blue text, Ink Charcoal buttons, Aged Brass lines */
   html,body{background:#5F6953;color:#0D2339}
   main{background:#5F6953}
@@ -61,19 +61,98 @@
   .col{margin-top:0}
   a:focus-visible{outline-color:#0D2339}
   main>h1{color:#F7F5EF}main>.sub{color:rgba(247,245,239,.82)}main>.back{color:rgba(247,245,239,.8)}main>.back:hover{color:#FAFAF6}
+  .col{max-width:760px}
+  section.book{margin-top:32px;padding-top:32px}
+  .bookwrap{max-width:440px;margin:0 auto;overflow:hidden}
+  .bookings{display:block;width:100%;height:1750px;margin-top:-96px;border:0;background:#FFFFFF}
+  .newwin{font-size:12.5px !important;margin-top:14px !important;text-align:center}.newwin a{color:#0D2339;text-decoration:underline;text-decoration-color:rgba(13,35,57,.35);text-underline-offset:3px}
+  @media (max-width:640px){.bookings{height:1800px}}
   @media (max-width:640px){main{padding:64px 18px 56px}.panel{margin-top:40px;padding:40px 22px 44px}}
-  section .paper-note{margin-top:6px;font-size:13px;line-height:1.55;color:#0D2339;opacity:.8}
-  .floatback{position:fixed;top:40px;left:44px;z-index:5;font-family:"DM Sans",Arial,sans-serif;font-size:12px;letter-spacing:4px;text-transform:uppercase;color:rgba(247,245,239,.85);text-decoration:none;background:rgba(95,105,83,.92);padding:8px 12px}
-  .floatback:hover{color:#FAFAF6}
+  /* Schedule v3: Linen page, Ink Blue stage, white scheduler */
+  html,body,main{background:#F7F5EF}
+  .frame{border-color:rgba(166,138,91,.55)}
+  main>h1{color:#0D2339}main>.sub{color:rgba(13,35,57,.72)}main>.back{color:rgba(13,35,57,.72)}main>.back:hover{color:#0D2339}
+  .intro{margin-top:30px;max-width:560px;text-align:center;font-size:16px;line-height:1.6;color:#0D2339}
+  .stage{position:relative;z-index:2;width:100%;max-width:1040px;margin-top:44px;background:#0D2339;padding:56px 24px 40px;display:flex;flex-direction:column;align-items:center}
+  .stage::before{content:"";position:absolute;inset:14px;border:1px solid rgba(166,138,91,.55);pointer-events:none}
+  .who{font-family:"DM Sans",Arial,sans-serif;font-weight:400;font-size:13px;letter-spacing:.32em;text-indent:.32em;text-transform:uppercase;color:#F7F5EF;margin-bottom:22px}
+  .bookwrap{width:100%;max-width:420px;margin:0 auto;overflow:hidden;background:#FFFFFF}
+  .bookings{display:block;width:calc(100% + 20px);margin-left:-10px;height:1750px;margin-top:-96px;border:0;background:#FFFFFF}
+  .newwin{margin-top:18px;font-size:12.5px;text-align:center}.newwin a{color:rgba(247,245,239,.85);text-decoration:underline;text-decoration-color:rgba(247,245,239,.35);text-underline-offset:3px}
+  .urgent{margin-top:28px;max-width:620px;text-align:center;font-size:13px;line-height:1.6;color:rgba(13,35,57,.8)}
+  @media (max-width:640px){.stage{padding:44px 12px 32px}.stage::before{inset:8px}.bookings{height:1850px}.intro{font-size:15px}}
+  /* Schedule v4: white card inside the Ink Blue stage */
+  .stage{margin-top:48px}
+  .card{width:100%;max-width:600px;background:#FFFFFF;padding:48px 44px 36px}
+  .welcome{font-family:"Montserrat","DM Sans",Arial,sans-serif;font-weight:600;font-size:18px;line-height:1.35;letter-spacing:.01em;text-transform:none;color:#2F2F31;margin:0}
+  .lede{margin-top:14px;font-size:16px;line-height:1.7;color:#0D2339}
+  .divider{border:0;border-top:1px solid rgba(166,138,91,.45);margin:36px 0 28px}
+  .urgent{margin:24px auto 0;max-width:none;text-align:center;font-size:13px;line-height:1.6;color:#7A7A7A}
+  @media (max-width:640px){.card{padding:32px 18px 26px}.welcome{font-size:17px}.lede{font-size:15px}}
+  main>.back-end{margin:40px 0 0;font-size:11px;letter-spacing:3.5px}
+  /* Schedule v5 (Bryan's spec): Linen II page, Linen III card, no dark stage */
+  html,body,main{background:#F7F5EF}
+  main>h1{color:#2F2F31}
+  main>.back,main>.back-end{color:#484A3F}main>.back:hover,main>.back-end:hover{color:#2F2F31}
+  .card{position:relative;z-index:2;width:100%;max-width:640px;margin-top:48px;background:#FAFAF6;border:1px solid #D3CEC3;border-top:2px solid #A68A5B;box-shadow:0 12px 32px rgba(47,47,49,.04);padding:48px}
+  .welcome{font-family:"Montserrat","DM Sans",Arial,sans-serif;font-weight:700;font-size:19px;line-height:1.35;color:#5F6953;margin:0}
+  .lede{margin-top:14px;font-size:16px;line-height:1.6;color:#484A3F}
+  .divider{border:0;border-top:1px solid rgba(201,192,179,.5);margin:36px 0 28px}
+  .urgent{margin:28px auto 0;max-width:none;text-align:center;font-size:13.5px;line-height:1.6;color:#484A3F}
+  .newwin{margin-top:20px;font-size:12.5px;text-align:center}.newwin a{color:#484A3F;text-decoration:underline;text-decoration-color:rgba(72,74,63,.35);text-underline-offset:3px}
+  @media (max-width:640px){.card{padding:24px;margin-top:36px}.welcome{font-size:18px}.lede{font-size:15px}.bookings{height:1850px}}
+  /* v6: white card, Shire Back + subtitle, floating Back */
+  .card{background:#FFFFFF}
+  .welcome{color:#2F2F31}
+  main>.back,main>.sub{color:#484A3F}main>.back:hover{color:#2F2F31}
+  .floatback{position:fixed;top:40px;left:44px;z-index:5;font-family:"DM Sans",Arial,sans-serif;font-size:12px;letter-spacing:4px;text-transform:uppercase;color:#484A3F;text-decoration:none;background:rgba(247,245,239,.92);padding:8px 12px}
+  .floatback:hover{color:#2F2F31}
   @media (max-width:640px){.floatback{top:20px;left:20px;font-size:11px;letter-spacing:3px;padding:7px 10px}}
-  /* request page: fixed page, only the form panel scrolls */
+  /* v7: fixed page; title + intro stay put, only the booking panel scrolls */
   html,body{height:100%;overflow:hidden}
-  main{height:100vh;height:100dvh;min-height:0;padding:52px 28px 28px}
-  .formpanel{flex:1 1 auto;min-height:0;margin-top:40px;padding:28px;display:block}
-  .msform{display:block;width:100%;height:100%;border:0;background:#FAFAF6}
-  .newwin{margin-top:12px;font-size:12px;text-align:center}
-  .newwin a{color:rgba(247,245,239,.8);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(247,245,239,.4)}
-  @media (max-width:640px){main{padding:60px 12px 16px}.formpanel{margin-top:24px;padding:14px 10px}}
+  main{height:100vh;height:100dvh;min-height:0;padding:52px 28px 40px;overflow:hidden}
+  main>h1{font-size:44px;flex:none}
+  .intro{flex:none;width:100%;max-width:640px;margin-top:26px;text-align:center}
+  .intro .welcome{color:#2F2F31;font-size:18px}
+  .intro .lede{margin:10px auto 0;max-width:600px;font-size:15.5px;line-height:1.6;color:#484A3F}
+  .card{flex:1 1 auto;min-height:0;margin-top:26px;width:100%;max-width:640px;padding:20px 32px 16px;display:flex;flex-direction:column;background:#FFFFFF}
+  .bookwrap{flex:1 1 auto;min-height:0;position:relative;width:100%;max-width:420px;margin:0 auto;overflow:hidden}
+  .bookings{position:absolute;left:-10px;top:-96px;width:calc(100% + 20px);height:calc(100% + 96px);margin:0;border:0}
+  .card .urgent{flex:none;margin:14px 0 0;padding-top:12px;border-top:1px solid rgba(201,192,179,.5);font-size:12.5px;line-height:1.5;color:#484A3F;text-align:center}
+  .newwin{flex:none;margin-top:12px}
+  @media (max-width:640px){
+    main{padding:58px 14px 22px}
+    main>h1{font-size:30px;letter-spacing:9px;text-indent:9px}
+    .intro{margin-top:16px}.intro .welcome{font-size:15.5px}.intro .lede{font-size:13.5px;line-height:1.5;margin-top:6px}
+    .card{margin-top:16px;padding:8px 6px 10px}
+    .bookings{height:calc(100% + 96px)}
+    .card .urgent{font-size:11.5px;margin-top:8px;padding-top:8px}
+    .newwin{margin-top:8px;font-size:11.5px}
+  }
+  @media (max-height:640px) and (min-width:641px){.intro .lede{display:none}}
+  /* v8: the card's own scroller carries the full-height scheduler, so one scroll runs top to bottom */
+  .card{overflow:hidden}
+  .scroller{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:#D3CEC3 transparent}
+  .scroller .bookwrap{flex:none;position:relative;height:1654px;max-width:420px;margin:0 auto;overflow:hidden}
+  .scroller .bookings{position:absolute;left:-10px;top:-96px;width:calc(100% + 20px);height:1750px}
+  @media (max-width:640px){.scroller .bookwrap{height:1754px}.scroller .bookings{height:1850px}}
+  main>.sub{flex:none;margin-top:16px;color:#484A3F}
+  @media (max-width:640px){main>.sub{margin-top:10px;font-size:14px;letter-spacing:6px;text-indent:6px}}
+  /* v9: narrower card, side space about halved */
+  .card{max-width:500px;padding-left:16px;padding-right:16px}
+  /* v10: caps heading like home buttons, left-aligned intro, more air under title */
+  .intro{max-width:500px;margin-top:40px;text-align:left}
+  .intro .welcome{font-family:"Montserrat","DM Sans",Arial,sans-serif;font-weight:600;font-size:13px;line-height:1.4;letter-spacing:.14em;text-transform:uppercase;color:#2F2F31}
+  .intro .lede{margin:10px 0 0;max-width:none;text-align:left}
+  @media (max-width:640px){.intro{margin-top:24px}.intro .welcome{font-size:11.5px}}
+  /* v13: letter-style intro (EB Garamond, like Bryan's letter template) */
+  .intro .lede{font-family:"EB Garamond",Georgia,serif;font-size:19px;line-height:1.75;color:#2F2F31;margin-top:14px;letter-spacing:0}
+  .intro .lede em{font-style:italic}
+  @media (max-width:640px){.intro .lede{font-size:16.5px;line-height:1.6}}
+  /* v15: welcome block 72px wider than the card on each side */
+  .intro{max-width:644px}
+  .formcard{max-width:760px;padding:0;overflow:hidden}
+  .formcard .msform{display:block;flex:1 1 auto;width:100%;min-height:0;border:0;background:#FFFFFF}
 </style>
 </head>
 <body>
@@ -82,8 +161,8 @@
 <main>
   <h1>Records Request</h1>
   <p class="sub">Monson Vision</p>
-  <div class="panel formpanel">
-    <iframe class="msform" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=VcmsRZ5yuE2KsJAtCBu1yfQqU93Hb2RHlSgYtVdmuD9UODlTVzlCTFlZU1FESDRONlVIMUJERlVBNi4u&embed=true" title="Patient records request form" allowfullscreen></iframe>
+  <div class="card formcard">
+    <iframe class="msform" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=VcmsRZ5yuE2KsJAtCBu1yfQqU93Hb2RHlSgYtVdmuD9UODlTVzlCTFlZU1FESDRONlVIMUJERlVBNi4u&embed=true" title="Patient records request form"></iframe>
   </div>
   <p class="newwin"><a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=VcmsRZ5yuE2KsJAtCBu1yfQqU93Hb2RHlSgYtVdmuD9UODlTVzlCTFlZU1FESDRONlVIMUJERlVBNi4u" target="_blank" rel="noopener">Having trouble? Open the form in a new window</a></p>
 </main>
