@@ -47,6 +47,8 @@
   main{background:#C9C0B3}
   .frame{border-color:rgba(166,138,91,.7)}
   .panel{width:100%;max-width:1040px;margin-top:56px;background:#FAFAF6;padding:64px 48px 72px;display:flex;justify-content:center;position:relative;z-index:2}
+  .panel::before{content:"";position:absolute;inset:14px;border:1px solid rgba(166,138,91,.6);pointer-events:none}
+  @media (max-width:640px){.panel::before{inset:8px}}
   .back{color:rgba(13,35,57,.75)}.back:hover{color:#0D2339}
   h1,h2,section p,.call,.paper,dd,dd a{color:#0D2339}
   .sub,.secure,dt{color:rgba(13,35,57,.72)}
