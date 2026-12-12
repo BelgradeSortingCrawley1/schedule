@@ -45,6 +45,7 @@
   @media (max-width:640px){.btn{font-size:13px;letter-spacing:3px;text-indent:3px;padding:0 22px}.label{margin-top:44px}}
   .secure{margin-top:14px;display:flex;align-items:center;gap:7px;font-size:11.5px;letter-spacing:.4px;color:#6B7C90}
   .secure svg{flex:none}
+  @media (max-width:640px){.secure{flex-wrap:wrap;justify-content:center;row-gap:3px}.secure .dot{display:none}.secure .l2{flex-basis:100%;text-align:center}}
   .paper:focus-visible,.contact a:focus-visible{outline:2px solid #2A384C;outline-offset:4px}
 </style>
 </head>
@@ -57,7 +58,7 @@
   <p class="label">For Patients</p>
   <p class="note">To request a personal copy of your medical or financial records&mdash;or to authorize release directly to another provider&mdash;please complete our online request form. Once submitted, requests are processed within 30 calendar days.</p>
   <a class="btn" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=VcmsRZ5yuE2KsJAtCBu1yfQqU93Hb2RHlSgYtVdmuD9UODlTVzlCTFlZU1FESDRONlVIMUJERlVBNi4u">Begin Patient Request</a>
-  <p class="secure"><svg width="11" height="13" viewBox="0 0 11 13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1"><rect x=".5" y="5.5" width="10" height="7" rx="1"/><path d="M2.5 5.5V3.5a3 3 0 0 1 6 0v2"/></svg>Secure, encrypted submission &middot; Kept confidential under HIPAA</p>
+  <p class="secure"><svg width="11" height="13" viewBox="0 0 11 13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1"><rect x=".5" y="5.5" width="10" height="7" rx="1"/><path d="M2.5 5.5V3.5a3 3 0 0 1 6 0v2"/></svg><span>Secure, encrypted submission</span><span class="dot">&middot;</span><span class="l2">Kept confidential under HIPAA</span></p>
   <a class="paper" href="/records/records-authorization.pdf" download>Prefer paper? Download PDF authorization form</a>
   <div class="rule" aria-hidden="true"></div>
   <p class="label">For Medical Practices</p>
