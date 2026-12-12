@@ -108,6 +108,28 @@
   .floatback{position:fixed;top:40px;left:44px;z-index:5;font-family:"DM Sans",Arial,sans-serif;font-size:12px;letter-spacing:4px;text-transform:uppercase;color:#484A3F;text-decoration:none;background:rgba(247,245,239,.92);padding:8px 12px}
   .floatback:hover{color:#2F2F31}
   @media (max-width:640px){.floatback{top:20px;left:20px;font-size:11px;letter-spacing:3px;padding:7px 10px}}
+  /* v7: fixed page; title + intro stay put, only the booking panel scrolls */
+  html,body{height:100%;overflow:hidden}
+  main{height:100vh;height:100dvh;min-height:0;padding:52px 28px 40px;overflow:hidden}
+  main>h1{font-size:44px;flex:none}
+  .intro{flex:none;width:100%;max-width:640px;margin-top:26px;text-align:center}
+  .intro .welcome{color:#2F2F31;font-size:18px}
+  .intro .lede{margin:10px auto 0;max-width:600px;font-size:15.5px;line-height:1.6;color:#484A3F}
+  .card{flex:1 1 auto;min-height:0;margin-top:26px;width:100%;max-width:640px;padding:20px 32px 16px;display:flex;flex-direction:column;background:#FFFFFF}
+  .bookwrap{flex:1 1 auto;min-height:0;position:relative;width:100%;max-width:440px;margin:0 auto;overflow:hidden}
+  .bookings{position:absolute;left:-10px;top:-96px;width:calc(100% + 20px);height:calc(100% + 96px);margin:0;border:0}
+  .card .urgent{flex:none;margin:14px 0 0;padding-top:12px;border-top:1px solid rgba(201,192,179,.5);font-size:12.5px;line-height:1.5;color:#484A3F;text-align:center}
+  .newwin{flex:none;margin-top:12px}
+  @media (max-width:640px){
+    main{padding:58px 14px 22px}
+    main>h1{font-size:30px;letter-spacing:9px;text-indent:9px}
+    .intro{margin-top:16px}.intro .welcome{font-size:15.5px}.intro .lede{font-size:13.5px;line-height:1.5;margin-top:6px}
+    .card{margin-top:16px;padding:8px 6px 10px}
+    .bookings{height:calc(100% + 96px)}
+    .card .urgent{font-size:11.5px;margin-top:8px;padding-top:8px}
+    .newwin{margin-top:8px;font-size:11.5px}
+  }
+  @media (max-height:640px) and (min-width:641px){.intro .lede{display:none}}
 </style>
 </head>
 <body>
@@ -115,11 +137,12 @@
 <a class="floatback" href="/" aria-label="Back to home">&larr; Back</a>
 <main>
   <h1>Schedule</h1>
-  <div class="card">
+  <div class="intro">
     <h2 class="welcome">For Established Monson Vision Patients</h2>
     <p class="lede">Whether you&rsquo;d like to check in, review your progress, or just let us know how you&rsquo;re doing, Dr. Monson sets aside complimentary 15-minute phone and video conversations to stay connected with you one-on-one. Select a format below to choose a time.</p>
-    <hr class="divider">
-    <div class="bookwrap"><iframe class="bookings" src="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" title="Book a conversation with Dr. Monson" loading="lazy"></iframe></div>
+  </div>
+  <div class="card">
+    <div class="bookwrap"><iframe class="bookings" src="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" title="Book a conversation with Dr. Monson"></iframe></div>
     <p class="urgent">This scheduling tool is not monitored for urgent concerns. For a medical emergency, call 911 or go to the nearest emergency room.</p>
   </div>
   <p class="newwin"><a href="https://bookings.cloud.microsoft/book/BryanMonsonMD@bryanmonsonmd.com/" target="_blank" rel="noopener">Having trouble? Open the scheduler in a new window</a></p>
