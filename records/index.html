@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300&family=DM+Sans:wght@400&display=swap" rel="stylesheet">
-<title>Medical Records | Monson Vision</title>
+<title>Records Request | Monson Vision</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
   :root{color-scheme:light only}
@@ -34,18 +34,32 @@
   @media (max-width:640px){h1{font-size:28px;letter-spacing:7px;text-indent:7px}.sub{font-size:12px;letter-spacing:4px;text-indent:4px}.btn{width:min(280px,80vw)}main{background-attachment:scroll}}
   .frame{position:fixed;inset:22px;border:1px solid rgba(42,56,76,.28);pointer-events:none;z-index:1}
   @media (max-width:640px){.frame{inset:12px}}
+  .label{margin-top:52px;font-size:12px;letter-spacing:5px;text-indent:5px;text-transform:uppercase;color:#2A384C}
+  .label+.note{margin-top:16px}
+  .btn{margin-top:30px;width:auto;padding:0 30px;font-size:15px;letter-spacing:5px;text-indent:5px}
+  .paper{margin-top:18px;font-size:13px;color:#52677F;text-decoration:none;border-bottom:1px solid rgba(82,103,127,.35)}
+  .paper:hover{color:#2A384C;border-color:#2A384C}
+  .rule{margin-top:56px;width:64px;height:1px;background:#9A7B4A;opacity:.6}
+  .contact{margin-top:20px;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#2A384C;line-height:2}
+  .contact a{color:#2A384C;text-decoration:none}.contact a:hover{text-decoration:underline}
+  @media (max-width:640px){.btn{font-size:13px;letter-spacing:3px;text-indent:3px;padding:0 22px}.label{margin-top:44px}}
+  .paper:focus-visible,.contact a:focus-visible{outline:2px solid #2A384C;outline-offset:4px}
 </style>
 </head>
 <body>
 <div class="frame" aria-hidden="true"></div>
 <main>
   <a class="back" href="/">Back</a>
-  <h1>Medical Records</h1>
+  <h1>Records Request</h1>
   <p class="sub">Monson Vision</p>
-  <p class="note">To request a personal copy of your medical records, or to authorize the release of your records directly to another physician, please complete the request form. Once submitted, your request will be processed and fulfilled within 30 calendar days.</p>
-  <p class="note small">Medical practices: please fax your request along with a signed patient HIPAA release directly to +1&nbsp;(385)&nbsp;238&#8209;1949.</p>
-  <a class="btn" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=VcmsRZ5yuE2KsJAtCBu1yfQqU93Hb2RHlSgYtVdmuD9UODlTVzlCTFlZU1FESDRONlVIMUJERlVBNi4u">Begin Request</a>
-  <p class="foot"><a href="mailto:records@monsonvision.com">records@monsonvision.com</a><br>Fax +1&nbsp;(385)&nbsp;238&#8209;1949</p>
+  <p class="label">For Patients</p>
+  <p class="note">To request a personal copy of your medical or financial records&mdash;or to authorize release directly to another provider&mdash;please complete our online request form. Once submitted, requests are processed within 30 calendar days.</p>
+  <a class="btn" href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=VcmsRZ5yuE2KsJAtCBu1yfQqU93Hb2RHlSgYtVdmuD9UODlTVzlCTFlZU1FESDRONlVIMUJERlVBNi4u">Begin Patient Request</a>
+  <a class="paper" href="/records/records-authorization.pdf" download>Prefer paper? Download PDF authorization form</a>
+  <div class="rule" aria-hidden="true"></div>
+  <p class="label">For Medical Practices</p>
+  <p class="note">If a shared patient has signed a HIPAA release at your office, please submit the signed authorization directly to our records team:</p>
+  <p class="contact"><a href="mailto:records@monsonvision.com">records@monsonvision.com</a><br>Fax +1&nbsp;(385)&nbsp;238&#8209;1949</p>
 </main>
 </body>
 </html>
